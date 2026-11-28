@@ -1,8 +1,8 @@
 {
-  "versionName": "1.9",
+  "versionName": "1.8",
   "packageName": "ru.xiaomi.scanner",
   "apkUrl": "https://github.com/zetvorg/Scanner/releases/download/1.7/Xiaomi.AI.Scanner.15.9.78.v1.7.apk",
-  "fileSizeMB": 81.17,
+  "fileSizeMB": 81.3,
   "releaseDate": "2026-11-28",
   "changelog": [
     "проверка",
