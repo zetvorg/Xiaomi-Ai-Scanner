@@ -96,6 +96,12 @@
 * Добавлены переводчик (RU/EN), распознавание текста (OCR, RU/EN), экспорт в PPTX и запуск из ярлыка в шторке управления.
 * Выполнена локализация интерфейса на русский язык, добавлена светлая тема и эффект «жидкого стекла» в переводчике.
 
+**RU:** Экспериментальная сборка (`armeabi-v7a`) — только для старых 32-битных устройств. Если у вас `arm64-v8a` или стабильная версия `2.1`, эту сборку ставить не нужно — ждите `2.2`. Не ставьте её поверх `2.1` или `2.2`. Обновлений и поддержки ветки не будет, баг-репорты не присылайте.
+
+**EN:** Experimental build (`armeabi-v7a`) — only for old 32-bit devices. If you have `arm64-v8a` or stable `2.1`, do not install this build — wait for `2.2`. Do not install it over `2.1` or `2.2`. No updates or future support; please do not send bug reports.
+
+Release: https://github.com/zetvorg/Xiaomi-Ai-Scanner/releases/tag/armeabi-v7a
+
 ---
 
 ## Автор
