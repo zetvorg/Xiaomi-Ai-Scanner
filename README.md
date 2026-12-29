@@ -100,7 +100,7 @@
 
 **EN:** Experimental build (`armeabi-v7a`) — only for old 32-bit devices. If you have `arm64-v8a` or stable `2.1`, do not install this build — wait for `2.2`. Do not install it over `2.1` or `2.2`. No updates or future support; please do not send bug reports.
 
-Release (`armeabi-v7a`): https://github.com/zetvorg/Xiaomi-Ai-Scanner/releases/tag/armeabi-v7a
+Release Android 7+ (`armeabi-v7a`): https://github.com/zetvorg/Xiaomi-Ai-Scanner/releases/tag/armeabi-v7a
 
 ---
 
