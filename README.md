@@ -99,6 +99,8 @@
 
 **RU:** Экспериментальная сборка android 7+(`armeabi-v7a`) — только для старых 32-битных устройств. Если у вас `arm64-v8a` или стабильная версия `2.1/2.2` - эту сборку не ставить. Не ставьте её поверх `2.1` или `2.2`. Обновлений и поддержки экспериментальной ветки не будет, баг-репорты не присылайте.
 
+Релиз Android 7+ (`armeabi-v7a`): https://github.com/zetvorg/Xiaomi-Ai-Scanner/releases/tag/armeabi-v7a
+
 **EN:** Experimental build android 7+ (`armeabi-v7a`) — only for old 32-bit devices. If you have `arm64-v8a` or stable `2.1/2.2`, do not install this build. Do not install it over `2.1` or `2.2`. No updates or future support; please do not send bug reports.
 
 Release Android 7+ (`armeabi-v7a`): https://github.com/zetvorg/Xiaomi-Ai-Scanner/releases/tag/armeabi-v7a
